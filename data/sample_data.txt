@@ -1,0 +1,31 @@
+Sample test records
+
+Student 1
+Roll: CS101
+Name: Arjun Kumar
+Age: 19
+Department: CSE
+Year: 2
+Section: A
+Contact: 9876543210
+Status: Active
+
+Student 2
+Roll: CS102
+Name: Priya Sharma
+Age: 20
+Department: CSE
+Year: 2
+Section: A
+Contact: 9876501234
+Status: Active
+
+Student 3
+Roll: EC201
+Name: Ravi Patel
+Age: 19
+Department: ECE
+Year: 2
+Section: B
+Contact: 9876512345
+Status: Active
